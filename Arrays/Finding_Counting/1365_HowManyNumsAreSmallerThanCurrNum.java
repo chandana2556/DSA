@@ -1,4 +1,4 @@
-// Problem: LeetCode 1365 - How Many Numbers Are Smaller Than the Current Number
+// Problem: LeetCode 1365 - How Many Numbers Are Smaller Than the Current Number.
 // Description:
 // Given an array nums, for each element nums[i],
 // return how many numbers in the array are strictly
