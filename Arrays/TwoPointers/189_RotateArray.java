@@ -22,7 +22,7 @@ class Solution {
         }
     }
 }
-
+// run time error and doesn't pass all the test cases
 /*
 Time Complexity: O(n * k)
 Space Complexity: O(1)
